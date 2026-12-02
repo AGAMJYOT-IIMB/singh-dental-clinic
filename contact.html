@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b5d63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link href="css/vendor/bootstrap.min.css" rel="stylesheet">
+<link href="css/vendor/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+
+<title>Book an Appointment | Singh Dental Clinic &amp; Implant Centre, LCT Ghat, Patna</title>
+<meta name="description" content="Book an appointment at Singh Dental Clinic &amp; Implant Centre near Mahavir Vatsalya Hospital, LCT Ghat, Patna. WhatsApp or call +91 70041 83609. Timings, directions and map.">
+</head>
+<body data-page="contact">
+<a class="visually-hidden-focusable" href="#main">Skip to main content</a>
+<div class="topbar py-2 d-none d-md-block">
+  <div class="container d-flex justify-content-between align-items-center">
+    <span><i class="bi bi-geo-alt me-1"></i>Above Manish Medical, near Mahavir Vatsalya Hospital, LCT Ghat, Patna</span>
+    <span><i class="bi bi-telephone me-1"></i><a href="tel:+917004183609">+91 70041 83609</a> <span class="mx-2">·</span> <span class="open-now-text">Checking hours…</span></span>
+  </div>
+</div>
+<nav class="navbar navbar-expand-lg sticky-top py-3" aria-label="Main">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Singh Dental Clinic &amp; Implant Centre<small>LCT Ghat, Patna</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" data-page="index" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" data-page="about" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" data-page="services" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" data-page="contact" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn btn-book" href="contact.html#book"><i class="bi bi-calendar2-check me-1"></i>Book appointment</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container reveal">
+      <p class="eyebrow mb-2">Contact</p>
+      <h1 class="mb-2">Book an appointment</h1>
+      <p class="lead text-muted-2 mb-0">Fill this in and it opens WhatsApp with your request ready to send. We'll confirm your slot.</p>
+    </div>
+  </section>
+
+  <section class="section pt-5" id="book">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-7 reveal">
+          <form class="booking-card needs-validation" id="bookingForm" novalidate>
+            <h2 class="h4 mb-4">Your appointment request</h2>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="bName" class="form-label fw-semibold">Full name</label>
+                <input type="text" class="form-control" id="bName" autocomplete="name" required>
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="bPhone" class="form-label fw-semibold">Mobile number</label>
+                <input type="tel" class="form-control" id="bPhone" autocomplete="tel" inputmode="tel" pattern="[0-9+\s-]{10,15}" required>
+                <div class="invalid-feedback">Please enter a valid 10-digit mobile number.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="bService" class="form-label fw-semibold">Treatment</label>
+                <select class="form-select" id="bService" required>
+                  <option value="">Choose one</option>
+                  <option>Single-sitting root canal</option><option>Dental implants</option><option>Crowns, bridges &amp; veneers</option><option>Smile designing</option><option>Cosmetic fillings</option><option>Braces</option><option>Painless extractions</option><option>Fixed &amp; removable teeth</option><option>Jaw &amp; tooth fracture treatment</option><option>Scaling &amp; polishing</option><option>X-ray / RVG</option><option>Laser dentistry</option>
+                  <option>Not sure / consultation</option>
+                </select>
+                <div class="invalid-feedback">Please choose a treatment.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="bDate" class="form-label fw-semibold">Preferred date</label>
+                <input type="date" class="form-control" id="bDate" required>
+                <div class="invalid-feedback" id="dateFeedback">Please pick a date when the clinic is open.</div>
+              </div>
+              <div class="col-12">
+                <span class="form-label fw-semibold d-block mb-2">Preferred time</span>
+                <div class="d-flex flex-wrap gap-3">
+                  <div class="form-check"><input class="form-check-input" type="radio" name="bTime" id="tMorning" value="Morning" checked><label class="form-check-label" for="tMorning">Morning</label></div>
+                  <div class="form-check"><input class="form-check-input" type="radio" name="bTime" id="tEvening" value="Evening"><label class="form-check-label" for="tEvening">Evening</label></div>
+                </div>
+              </div>
+              <div class="col-12">
+                <label for="bNote" class="form-label fw-semibold">Anything we should know? <span class="text-muted-2 fw-normal">(optional)</span></label>
+                <textarea class="form-control" id="bNote" rows="3" maxlength="300" placeholder="e.g. pain in lower left tooth since 2 days"></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-book btn-lg w-100 mt-4"><i class="bi bi-whatsapp me-2"></i>Send request on WhatsApp</button>
+            <p class="small text-muted-2 mt-3 mb-0">Prefer to talk? Call <a href="tel:+917004183609">+91 70041 83609</a>. In a dental emergency, call us directly.</p>
+          </form>
+        </div>
+        <div class="col-lg-5 reveal">
+          <div class="mb-4">
+            <span class="status-pill mb-3"><span class="status-dot"></span><span class="open-now-text">Checking hours…</span></span>
+            <h2 class="h4">Clinic hours</h2>
+            <table class="table table-borderless hours-table mb-0" id="hoursTable"></table>
+          </div>
+          <div class="mb-4">
+            <h2 class="h4">Find us</h2>
+            <p class="mb-2">Above Manish Medical, near Mahavir Vatsalya Hospital, LCT Ghat, Patna</p>
+            <a class="btn btn-outline-teal btn-sm" href="https://www.google.com/maps/search/?api=1&query=Singh+Dental+Clinic+and+Implant+Centre%2C+Danapur+Main+Road%2C+LCT+Ghat%2C+Patna" target="_blank" rel="noopener"><i class="bi bi-sign-turn-right me-1"></i>Get directions</a>
+          </div>
+          <iframe class="map-frame" title="Map showing Singh Dental Clinic &amp; Implant Centre" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Singh+Dental+Clinic+and+Implant+Centre%2C+Danapur+Main+Road%2C+LCT+Ghat%2C+Patna&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="pt-5 pb-4 mt-0">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <h4 class="display-font fs-5 mb-2">Singh Dental Clinic &amp; Implant Centre</h4>
+        <p class="mb-2">Family dentistry &amp; dental implants by Dr. Prabhjyot Singh, BDS, MDS, PhD, MIDA, FAGE (Manipal).</p>
+        <p class="mb-0 small">Above Manish Medical, near Mahavir Vatsalya Hospital, LCT Ghat, Patna</p>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h4 class="mb-3">Visit</h4>
+        <ul class="list-unstyled small mb-0">
+          <li class="mb-2"><a href="index.html">Home</a></li>
+          <li class="mb-2"><a href="about.html">About</a></li>
+          <li class="mb-2"><a href="services.html">Services</a></li>
+          <li class="mb-2"><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h4 class="mb-3">Reach us</h4>
+        <ul class="list-unstyled small mb-0">
+          <li class="mb-2"><i class="bi bi-telephone me-2"></i><a href="tel:+917004183609">+91 70041 83609</a></li>
+          <li class="mb-2"><i class="bi bi-phone me-2"></i><a href="tel:+919431047551">+91 94310 47551</a></li>
+          <li class="mb-2"><i class="bi bi-whatsapp me-2"></i><a href="https://wa.me/919431047551" target="_blank" rel="noopener">WhatsApp us</a></li>
+          <li class="mb-2"><i class="bi bi-geo-alt me-2"></i><a href="https://www.google.com/maps/search/?api=1&query=Singh+Dental+Clinic+and+Implant+Centre%2C+Danapur+Main+Road%2C+LCT+Ghat%2C+Patna" target="_blank" rel="noopener">Get directions</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h4 class="mb-3">Hours</h4>
+        <p class="small mb-1">Mon–Sat: 9:00 AM – 8:00 PM · Sunday: 10:00 AM – 2:00 PM</p>
+        <p class="small mb-0 open-now-text"></p>
+      </div>
+    </div>
+    <hr class="border-secondary my-4">
+    <div class="d-flex flex-column flex-md-row justify-content-between small gap-2">
+      <span>© <span id="year"></span> Singh Dental Clinic &amp; Implant Centre. All rights reserved.</span>
+      <span>Website built by Agamjyot Singh with the clinic's permission.</span>
+    </div>
+  </div>
+</footer>
+<div class="float-actions">
+  <a id="toTop" href="#" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+  <a class="fa-call d-lg-none" href="tel:+917004183609" aria-label="Call the clinic"><i class="bi bi-telephone-fill"></i></a>
+  <a class="fa-wa" href="https://wa.me/919431047551?text=Hello%20Singh%20Dental%20Clinic%20%26%20Implant%20Centre%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+</div>
+<script src="js/vendor/bootstrap.bundle.min.js"></script>
+<script>window.CLINIC = { name: "Singh Dental Clinic & Implant Centre", whatsapp: "919431047551", hours: {"1": [["09:00", "20:00"]], "2": [["09:00", "20:00"]], "3": [["09:00", "20:00"]], "4": [["09:00", "20:00"]], "5": [["09:00", "20:00"]], "6": [["09:00", "20:00"]], "0": [["10:00", "14:00"]]} };</script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
