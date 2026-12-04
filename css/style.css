@@ -56,7 +56,8 @@ h2 { font-weight: 750; }
 
 /* Photo slots (replaced by real clinic photos) */
 .photo { border-radius: 20px; overflow: hidden; background: linear-gradient(135deg, var(--sdc-mint-2), #fff); aspect-ratio: 4/3; display: grid; place-items: center; color: var(--sdc-teal); position: relative; }
-.photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+.photo > img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 25%; }
+@supports not (aspect-ratio: 1 / 1) { .photo { height: 0; padding-top: 75%; } .photo.tall { padding-top: 133%; } }
 .photo .ph { text-align: center; font-weight: 600; font-size: .95rem; opacity: .8; }
 .photo .ph i { font-size: 2.2rem; display: block; margin-bottom: .4rem; }
 .photo.tall { aspect-ratio: 3/4; }
