@@ -133,3 +133,5 @@ footer h4 { color: #fff; font-size: 1rem; }
 .price-table th { color: var(--sdc-teal); font-size:.85rem; text-transform:uppercase; letter-spacing:.06em; }
 .price-table td, .price-table th { padding:.8rem .25rem; }
 .price-table tr:last-child td { border-bottom:0; }
+.service-icon .dicon { width: 30px; height: 30px; display: block; }
+.service-card a.fw-semibold { color: var(--sdc-teal); } .service-card a.fw-semibold:hover { color: var(--sdc-coral); }
